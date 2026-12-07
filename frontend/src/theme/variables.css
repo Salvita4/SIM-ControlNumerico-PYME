@@ -1,0 +1,13 @@
+:root {
+  --ion-color-primary: #a4133c;
+  --ion-color-primary-rgb: 164, 19, 60;
+  --ion-color-primary-contrast: #fff0f3;
+  --ion-color-primary-shade: #900f35;
+  --ion-color-primary-tint: #ad2b50;
+  --ion-color-secondary: #ff8fa3;
+  --ion-color-secondary-rgb: 255, 143, 163;
+  --ion-color-secondary-contrast: #590d22;
+  --ion-background-color: #ffccd5;
+  --ion-text-color: #590d22;
+  --ion-font-family: "IBM Plex Sans", system-ui, sans-serif;
+}
